@@ -100,6 +100,11 @@ footer{padding:34px 0 44px;text-align:center}
 footer img{height:34px;margin:0 auto 10px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
+.media-img{width:100%;height:auto;border-radius:12px;margin-bottom:16px}
+.media-video{position:relative;aspect-ratio:16/9;margin-bottom:16px}
+.media-video iframe,.media-video video{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}
+.hero-media{margin-top:26px;max-width:560px}
+.hero-media .media-video{margin-bottom:0}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media (max-width:820px){
   .hero-grid{grid-template-columns:1fr}
@@ -139,8 +144,9 @@ footer img{height:34px;margin:0 auto 10px}
         <a class="btn btn-link" href="#work" data-ar="شاهد الأعمال" data-en="See my work">شاهد الأعمال</a>
         <a class="btn" href="assets/Zeyad_Alhemyari_CV_Main_EN-AR.pdf" download data-ar="حمّل السيرة الذاتية" data-en="Download CV">حمّل السيرة الذاتية</a>
       </div>
+      <div class="hero-media" id="heroMedia" hidden></div>
     </div>
-    <svg class="tiles" viewBox="0 0 400 400" role="img" aria-label="Geometric pattern">
+    <svg class="tiles" id="heroTiles" viewBox="0 0 400 400" role="img" aria-label="Geometric pattern">
       <rect width="400" height="400" fill="#F7F5EE"/>
       <rect x="0" y="0" width="100" height="100" fill="#17352F"/>
       <path d="M100 0h100v100A100 100 0 0 1 100 0z" fill="#85CED1"/>
@@ -164,7 +170,7 @@ footer img{height:34px;margin:0 auto 10px}
 </section>
 
 <div class="stats">
-  <div class="wrap grid">
+  <div class="wrap grid" id="statsGrid">
     <div><div class="num">12</div><div class="lbl" data-ar="مشروعًا صحيًا مُموَّلًا من مانحين عملت على تقاريره" data-en="donor-funded health projects reported on">مشروعًا صحيًا مُموَّلًا من مانحين عملت على تقاريره</div></div>
     <div><div class="num">8</div><div class="lbl" data-ar="سنوات تقارير صحة وتغذية مع INTERSOS" data-en="years of health &amp; nutrition reporting with INTERSOS">سنوات تقارير صحة وتغذية مع INTERSOS</div></div>
     <div><div class="num">2005</div><div class="lbl" data-ar="بداية الخبرة في التصميم والتقنية والإدارة" data-en="career start across design, IT and management">بداية الخبرة في التصميم والتقنية والإدارة</div></div>
@@ -177,7 +183,7 @@ footer img{height:34px;margin:0 auto 10px}
     <p class="eyebrow" data-ar="ماذا أقدم" data-en="What I do">ماذا أقدم</p>
     <h2 data-ar="الخدمات" data-en="Services">الخدمات</h2>
     <p class="lead" data-ar="ثلاثة مسارات تجتمع في نقطة واحدة: معلومة دقيقة تصل إلى صانع القرار بشكل واضح وسريع." data-en="Three tracks meeting at one point: accurate information reaching decision-makers clearly and quickly.">ثلاثة مسارات تجتمع في نقطة واحدة: معلومة دقيقة تصل إلى صانع القرار بشكل واضح وسريع.</p>
-    <div class="grid3">
+    <div class="grid3" id="servicesGrid">
       <article class="card">
         <span class="tag tag-aqua" data-ar="المسار الرئيسي" data-en="Main track">المسار الرئيسي</span>
         <h3 data-ar="تحليل البيانات والتقارير" data-en="Data Analysis &amp; Reporting">تحليل البيانات والتقارير</h3>
@@ -209,7 +215,7 @@ footer img{height:34px;margin:0 auto 10px}
         </ul>
       </article>
     </div>
-    <div class="chips" aria-label="Skills">
+    <div class="chips" id="skillsChips" aria-label="Skills">
       <span class="chip">Power BI</span><span class="chip">Excel</span>
       <span class="chip" data-ar="ArcGIS (أساسي)" data-en="ArcGIS (basic)">ArcGIS (أساسي)</span>
       <span class="chip" data-ar="SQL (أساسيات)" data-en="SQL (fundamentals)">SQL (أساسيات)</span>
@@ -226,7 +232,7 @@ footer img{height:34px;margin:0 auto 10px}
   <div class="wrap">
     <p class="eyebrow" data-ar="نماذج من العمل" data-en="Selected work">نماذج من العمل</p>
     <h2 data-ar="أعمال مختارة" data-en="Selected Work">أعمال مختارة</h2>
-    <div class="grid3">
+    <div class="grid3" id="worksGrid">
       <article class="card"><h3 data-ar="تقارير ولوحات صحة وتغذية" data-en="Health &amp; Nutrition Reports and Dashboards">تقارير ولوحات صحة وتغذية</h3>
         <p data-ar="تقارير شهرية مفصلة وسردية ولوحات متابعة لـ12 مشروعًا صحيًا مُموَّلًا من مانحين خلال فترة عملي مع INTERSOS، غالبًا مشروع أو مشروعان في آن واحد." data-en="Detailed monthly and narrative reports and dashboards for 12 donor-funded health projects during my time with INTERSOS, usually one or two running concurrently.">تقارير شهرية مفصلة وسردية ولوحات متابعة لـ12 مشروعًا صحيًا مُموَّلًا من مانحين خلال فترة عملي مع INTERSOS، غالبًا مشروع أو مشروعان في آن واحد.</p></article>
       <article class="card"><h3 data-ar="خريطة انتشار في بنغلاديش" data-en="Distribution Map, Bangladesh">خريطة انتشار في بنغلاديش</h3>
@@ -247,7 +253,7 @@ footer img{height:34px;margin:0 auto 10px}
   <div class="wrap">
     <p class="eyebrow" data-ar="المسار المهني" data-en="Career path">المسار المهني</p>
     <h2 data-ar="الخبرة" data-en="Experience">الخبرة</h2>
-    <div class="timeline">
+    <div class="timeline" id="timeline">
       <article class="job">
         <div class="when">Oct 2018 – Jun 2026</div>
         <h3 data-ar="مسؤول تقارير الصحة والتغذية" data-en="Health &amp; Nutrition Reporting Officer">مسؤول تقارير الصحة والتغذية</h3>
@@ -310,7 +316,7 @@ footer img{height:34px;margin:0 auto 10px}
   <div class="wrap">
     <p class="eyebrow" data-ar="المؤهلات" data-en="Qualifications">المؤهلات</p>
     <h2 data-ar="التعليم والشهادات" data-en="Education &amp; Certificates">التعليم والشهادات</h2>
-    <div class="grid3">
+    <div class="grid3" id="educationGrid">
       <article class="card">
         <h3 data-ar="بكالوريوس علوم حاسوب / تقنية معلومات" data-en="Bachelor's in Computer Science / IT">بكالوريوس علوم حاسوب / تقنية معلومات</h3>
         <p data-ar="جامعة الأندلس، صنعاء — اليمن (2003–2007)" data-en="Al-Andalus University, Sana'a — Yemen (2003–2007)">جامعة الأندلس، صنعاء — اليمن (2003–2007)</p>
@@ -340,7 +346,7 @@ footer img{height:34px;margin:0 auto 10px}
     <div class="contact">
       <h2 data-ar="تواصل معي" data-en="Get in Touch">تواصل معي</h2>
       <p data-ar="مقيم في الرياض، وإقامتي سارية حتى فبراير 2028. أبحث عن فرصة في تحليل البيانات والتقارير أولًا، وأرحب أيضًا بأدوار التصميم والدعم التقني." data-en="Based in Riyadh with a valid iqama until February 2028. I'm looking first for data analysis and reporting roles, and I also welcome design and IT support roles.">مقيم في الرياض، وإقامتي سارية حتى فبراير 2028. أبحث عن فرصة في تحليل البيانات والتقارير أولًا، وأرحب أيضًا بأدوار التصميم والدعم التقني.</p>
-      <div class="rows">
+      <div class="rows" id="contactRows">
         <div><div class="k" data-ar="الموقع" data-en="Location">الموقع</div><div class="v" data-ar="الرياض، السعودية" data-en="Riyadh, Saudi Arabia">الرياض، السعودية</div></div>
         <div><div class="k" data-ar="الجوال" data-en="Phone">الجوال</div><div class="v"><a href="tel:+966553056805" dir="ltr">+966 55 305 6805</a></div></div>
         <div><div class="k" data-ar="البريد" data-en="Email">البريد</div><div class="v"><a href="mailto:z.hemyari@gmail.com">z.hemyari@gmail.com</a></div></div>
@@ -360,17 +366,109 @@ footer img{height:34px;margin:0 auto 10px}
 <script>
 (function(){
   var lang = 'ar';
+  var content = null;
   var titles = {
     ar: 'زياد الحميري — محلل بيانات · مصمم جرافيك · أخصائي تقني',
     en: 'Zeyad Alhemyari — Data Analyst · Graphic Designer · IT Specialist'
   };
   var btn = document.getElementById('langToggle');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function t(obj,field){ if(!obj) return ''; var v=obj[field+'_'+lang];
+    if(v==null||v==='') v=obj[field+'_ar']; return v==null?'':v; }
+  function mediaUrl(u){
+    if(!u) return '';
+    u=String(u).trim();
+    if(/^https?:\/\//i.test(u)||u.indexOf('data:')===0) return u;
+    u=u.replace(/^\//,'');
+    if(u.indexOf('H/')===0) u=u.slice(2);
+    return u;
+  }
+  function videoHtml(u){
+    if(!u) return '';
+    u=String(u).trim(); var m;
+    m=u.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{6,})/);
+    if(m) return '<div class="media-video"><iframe src="https://www.youtube-nocookie.com/embed/'+esc(m[1])+'" allowfullscreen loading="lazy" title="video"></iframe></div>';
+    m=u.match(/vimeo\.com\/(\d+)/);
+    if(m) return '<div class="media-video"><iframe src="https://player.vimeo.com/video/'+esc(m[1])+'" allowfullscreen loading="lazy" title="video"></iframe></div>';
+    if(/\.(mp4|webm)(\?.*)?$/i.test(u))
+      return '<div class="media-video"><video controls preload="metadata" src="'+esc(mediaUrl(u))+'"></video></div>';
+    return '';
+  }
+  function imgHtml(u,cls){ return u?'<img class="'+(cls||'media-img')+'" src="'+esc(mediaUrl(u))+'" alt="" loading="lazy">':''; }
+  function setText(sel,val){var el=document.querySelector(sel); if(el&&val) el.textContent=val;}
+  function render(){
+    if(!content) return;
+    var g=content.general, hero=content.hero;
+    if(g){ titles={ar:g.title_ar||titles.ar,en:g.title_en||titles.en};
+      document.title=titles[lang];
+      var nav=document.querySelectorAll('.nav nav a');
+      (g.nav||[]).forEach(function(n,i){ if(nav[i]) nav[i].textContent=t(n,'label'); });
+      setText('footer p',t(g,'footer')); }
+    if(hero){
+      setText('.hero .roles',t(hero,'roles'));
+      setText('.hero h1',t(hero,'headline'));
+      setText('.hero p.sub',t(hero,'sub'));
+      var btns=document.querySelectorAll('.hero .btns a');
+      if(btns[0]) btns[0].textContent=t(hero,'cta');
+      if(btns[1]) btns[1].textContent=t(hero,'work_link');
+      if(btns[2]) btns[2].textContent=t(hero,'cv_link');
+      var tiles=document.getElementById('heroTiles');
+      var old=document.getElementById('heroImg'); if(old) old.remove();
+      if(hero.image){ if(tiles) tiles.style.display='none';
+        var im=document.createElement('img'); im.id='heroImg'; im.className='tiles';
+        im.src=mediaUrl(hero.image); im.alt='';
+        if(tiles&&tiles.parentNode) tiles.parentNode.insertBefore(im,tiles);
+      } else if(tiles){ tiles.style.display=''; }
+      var hm=document.getElementById('heroMedia');
+      if(hm){ var vh=videoHtml(hero.video); hm.innerHTML=vh; hm.hidden=!vh; }
+    }
+    if(content.stats) document.getElementById('statsGrid').innerHTML=
+      (content.stats.items||[]).map(function(s){
+        return '<div><div class="num">'+esc(s.number)+'</div><div class="lbl">'+esc(t(s,'label'))+'</div></div>';}).join('');
+    var sv=content.services;
+    if(sv){ setText('#services .eyebrow',t(sv,'eyebrow')); setText('#services h2',t(sv,'heading'));
+      setText('#services .lead',t(sv,'lead'));
+      document.getElementById('servicesGrid').innerHTML=(sv.items||[]).map(function(c){
+        return '<article class="card"><span class="tag '+esc(c.tag_style||'tag-celery')+'">'+esc(t(c,'tag'))+
+        '</span><h3>'+esc(t(c,'title'))+'</h3><ul>'+
+        (c.points||[]).map(function(p){return '<li>'+esc(t(p,'text'))+'</li>';}).join('')+
+        '</ul></article>';}).join(''); }
+    if(content.skills) document.getElementById('skillsChips').innerHTML=
+      (content.skills.items||[]).map(function(s){
+        return '<span class="chip">'+esc(t(s,'name'))+'</span>';}).join('');
+    var wk=content.works;
+    if(wk){ setText('#work .eyebrow',t(wk,'eyebrow')); setText('#work h2',t(wk,'heading'));
+      document.getElementById('worksGrid').innerHTML=(wk.items||[]).map(function(c){
+        return '<article class="card">'+imgHtml(c.image)+videoHtml(c.video)+
+        '<h3>'+esc(t(c,'title'))+'</h3><p>'+esc(t(c,'text'))+'</p></article>';}).join(''); }
+    var ex=content.experience;
+    if(ex){ setText('#experience .eyebrow',t(ex,'eyebrow')); setText('#experience h2',t(ex,'heading'));
+      document.getElementById('timeline').innerHTML=(ex.items||[]).map(function(j){
+        return '<article class="job"><div class="when">'+esc(j.when)+'</div><h3>'+esc(t(j,'title'))+
+        '</h3><div class="where">'+esc(t(j,'where'))+'</div><p>'+esc(t(j,'text'))+'</p></article>';}).join(''); }
+    var ed=content.education;
+    if(ed){ setText('#education .eyebrow',t(ed,'eyebrow')); setText('#education h2',t(ed,'heading'));
+      document.getElementById('educationGrid').innerHTML=(ed.items||[]).map(function(c){
+        var lines=(c.lines||[]).map(function(l){return t(l,'text');});
+        var body=(c.style==='bullets')
+          ? '<ul>'+lines.map(function(l){return '<li>'+esc(l)+'</li>';}).join('')+'</ul>'
+          : lines.map(function(l){return '<p>'+esc(l)+'</p>';}).join('');
+        return '<article class="card"><h3>'+esc(t(c,'title'))+'</h3>'+body+'</article>';}).join(''); }
+    var ct=content.contact;
+    if(ct){ setText('#contact h2',t(ct,'heading')); setText('#contact .contact > p',t(ct,'intro'));
+      document.getElementById('contactRows').innerHTML=(ct.rows||[]).map(function(r){
+        var v=esc(t(r,'value'));
+        if(r.link) v='<a href="'+esc(r.link)+'"'+(String(r.link).indexOf('tel:')===0?' dir="ltr"':'')+'>'+v+'</a>';
+        return '<div><div class="k">'+esc(t(r,'label'))+'</div><div class="v">'+v+'</div></div>';}).join(''); }
+  }
   function setLang(next){
     lang = next;
     document.documentElement.lang = lang;
     document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
     document.title = titles[lang];
-    document.querySelectorAll('[data-ar]').forEach(function(el){
+    if (content) { render(); }
+    else document.querySelectorAll('[data-ar]').forEach(function(el){
       var v = el.getAttribute('data-' + lang);
       if (v !== null) el.textContent = v;
     });
@@ -380,8 +478,17 @@ footer img{height:34px;margin:0 auto 10px}
   btn.addEventListener('click', function(){ setLang(lang === 'ar' ? 'en' : 'ar'); });
   try {
     var saved = localStorage.getItem('zeyad-lang');
-    if (saved === 'en' || saved === 'ar') setLang(saved);
+    if (saved === 'en' || saved === 'ar') lang = saved;
   } catch(e){}
+  setLang(lang);
+  var names=['general','hero','stats','services','skills','works','experience','education','contact'];
+  Promise.all(names.map(function(n){
+    return fetch('content/'+n+'.json',{cache:'no-cache'}).then(function(r){
+      if(!r.ok) throw new Error(n); return r.json(); });
+  })).then(function(parts){
+    content={}; names.forEach(function(n,i){ content[n]=parts[i]; });
+    render();
+  }).catch(function(){ /* static HTML fallback stays */ });
 
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function(entries){

@@ -1,0 +1,57 @@
+{
+  "eyebrow_ar": "المؤهلات",
+  "eyebrow_en": "Qualifications",
+  "heading_ar": "التعليم والشهادات",
+  "heading_en": "Education & Certificates",
+  "items": [
+    {
+      "title_ar": "بكالوريوس علوم حاسوب / تقنية معلومات",
+      "title_en": "Bachelor's in Computer Science / IT",
+      "style": "paragraphs",
+      "lines": [
+        {
+          "text_ar": "جامعة الأندلس، صنعاء — اليمن (2003–2007)",
+          "text_en": "Al-Andalus University, Sana'a — Yemen (2003–2007)"
+        },
+        {
+          "text_ar": "اللغات: العربية (الأم) · الإنجليزية (بطلاقة)",
+          "text_en": "Languages: Arabic (native) · English (fluent)"
+        }
+      ]
+    },
+    {
+      "title_ar": "دبلومات وتدريب",
+      "title_en": "Diplomas & Training",
+      "style": "bullets",
+      "lines": [
+        {
+          "text_ar": "إدارة سلاسل الإمداد والعمليات اللوجستية — السودان، 2014",
+          "text_en": "Supply Chain Management & Logistics Operations — Sudan, 2014"
+        },
+        {
+          "text_ar": "دبلوم إدارة المستشفيات — المركز الكندي، 2012",
+          "text_en": "Diploma in Hospital Management — Canadian Training Centre, 2012"
+        },
+        {
+          "text_ar": "دبلوم محاسبة — الجامعة الأمريكية بالقاهرة، 2007",
+          "text_en": "Diploma in Accounting — American University in Cairo, 2007"
+        }
+      ]
+    },
+    {
+      "title_ar": "برامج تدريبية تقنية",
+      "title_en": "Technical Training Programs",
+      "style": "bullets",
+      "lines": [
+        {
+          "text_ar": "برنامج تدريبي مكثف MCSA — جامعة الأندلس، 2005",
+          "text_en": "MCSA intensive training program — Al-Andalus University, 2005"
+        },
+        {
+          "text_ar": "برنامج تدريبي مكثف CCNA — جامعة الأندلس، 2005",
+          "text_en": "CCNA intensive training program — Al-Andalus University, 2005"
+        }
+      ]
+    }
+  ]
+}

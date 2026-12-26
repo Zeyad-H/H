@@ -1,0 +1,36 @@
+{
+  "heading_ar": "تواصل معي",
+  "heading_en": "Get in Touch",
+  "intro_ar": "مقيم في الرياض، وإقامتي سارية حتى فبراير 2028. أبحث عن فرصة في تحليل البيانات والتقارير أولًا، وأرحب أيضًا بأدوار التصميم والدعم التقني.",
+  "intro_en": "Based in Riyadh with a valid iqama until February 2028. I'm looking first for data analysis and reporting roles, and I also welcome design and IT support roles.",
+  "rows": [
+    {
+      "label_ar": "الموقع",
+      "label_en": "Location",
+      "value_ar": "الرياض، السعودية",
+      "value_en": "Riyadh, Saudi Arabia",
+      "link": ""
+    },
+    {
+      "label_ar": "الجوال",
+      "label_en": "Phone",
+      "value_ar": "+966 55 305 6805",
+      "value_en": "+966 55 305 6805",
+      "link": "tel:+966553056805"
+    },
+    {
+      "label_ar": "البريد",
+      "label_en": "Email",
+      "value_ar": "z.hemyari@gmail.com",
+      "value_en": "z.hemyari@gmail.com",
+      "link": "mailto:z.hemyari@gmail.com"
+    },
+    {
+      "label_ar": "LinkedIn",
+      "label_en": "LinkedIn",
+      "value_ar": "Zeyad H",
+      "value_en": "Zeyad H",
+      "link": ""
+    }
+  ]
+}

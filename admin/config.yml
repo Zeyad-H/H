@@ -1,0 +1,356 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms@5/schema/sveltia-cms.json
+backend:
+  name: github
+  repo: Zeyad-H/H
+  branch: main
+  auth_methods: [token]
+app_title: "لوحة تحكم موقع زياد — Zeyad Website Admin"
+site_url: https://zeyad-h.github.io/H
+display_url: https://zeyad-h.github.io/H/
+media_folder: assets/uploads
+public_folder: /H/assets/uploads
+output:
+  omit_empty_optional_fields: false
+singletons:
+  - name: general
+    label: "عام — القائمة والتذييل (General)"
+    icon: settings
+    file: content/general.json
+    fields:
+        - name: title_ar
+          label: "عنوان المتصفح — Browser title (عربي)"
+          widget: string
+        - name: title_en
+          label: "عنوان المتصفح — Browser title (English)"
+          widget: string
+        - name: nav
+          label: "روابط القائمة — Menu links"
+          widget: list
+          summary: "{{label_ar}}"
+          fields:
+            - name: label_ar
+              label: "النص — Label (عربي)"
+              widget: string
+            - name: label_en
+              label: "النص — Label (English)"
+              widget: string
+        - name: footer_ar
+          label: "نص التذييل — Footer (عربي)"
+          widget: string
+        - name: footer_en
+          label: "نص التذييل — Footer (English)"
+          widget: string
+  - name: hero
+    label: "المقدمة الرئيسية (Hero)"
+    icon: home
+    file: content/hero.json
+    fields:
+        - name: roles_ar
+          label: "الأدوار — Roles (عربي)"
+          widget: string
+        - name: roles_en
+          label: "الأدوار — Roles (English)"
+          widget: string
+        - name: headline_ar
+          label: "العنوان الرئيسي — Headline (عربي)"
+          widget: string
+        - name: headline_en
+          label: "العنوان الرئيسي — Headline (English)"
+          widget: string
+        - name: sub_ar
+          label: "النص التعريفي — Intro text (عربي)"
+          widget: text
+        - name: sub_en
+          label: "النص التعريفي — Intro text (English)"
+          widget: text
+        - name: cta_ar
+          label: "زر التواصل — Contact button (عربي)"
+          widget: string
+        - name: cta_en
+          label: "زر التواصل — Contact button (English)"
+          widget: string
+        - name: work_link_ar
+          label: "رابط الأعمال — Work link (عربي)"
+          widget: string
+        - name: work_link_en
+          label: "رابط الأعمال — Work link (English)"
+          widget: string
+        - name: cv_link_ar
+          label: "زر السيرة — CV button (عربي)"
+          widget: string
+        - name: cv_link_en
+          label: "زر السيرة — CV button (English)"
+          widget: string
+        - name: image
+          label: "صورة (اختياري) — Image (optional)"
+          widget: image
+          required: false
+          hint: "اتركها فارغة لإخفاء الصورة. Leave empty to hide."
+        - name: video
+          label: "رابط فيديو (اختياري) — Video URL (optional)"
+          widget: string
+          required: false
+          hint: "رابط YouTube أو Vimeo أو ملف mp4. اتركه فارغًا للإخفاء. YouTube/Vimeo/mp4 link; leave empty to hide."
+  - name: stats
+    label: "الأرقام والإحصاءات (Stats)"
+    icon: bar_chart
+    file: content/stats.json
+    fields:
+        - name: items
+          label: "الأرقام — Stats"
+          widget: list
+          summary: "{{number}} — {{label_ar}}"
+          fields:
+            - name: number
+              label: "الرقم — Number"
+              widget: string
+            - name: label_ar
+              label: "الوصف — Label (عربي)"
+              widget: string
+            - name: label_en
+              label: "الوصف — Label (English)"
+              widget: string
+  - name: services
+    label: "الخدمات (Services)"
+    icon: work
+    file: content/services.json
+    fields:
+        - name: eyebrow_ar
+          label: "نص صغير فوق العنوان — Eyebrow (عربي)"
+          widget: string
+        - name: eyebrow_en
+          label: "نص صغير فوق العنوان — Eyebrow (English)"
+          widget: string
+        - name: heading_ar
+          label: "العنوان — Heading (عربي)"
+          widget: string
+        - name: heading_en
+          label: "العنوان — Heading (English)"
+          widget: string
+        - name: lead_ar
+          label: "النص التمهيدي — Lead (عربي)"
+          widget: text
+        - name: lead_en
+          label: "النص التمهيدي — Lead (English)"
+          widget: text
+        - name: items
+          label: "بطاقات الخدمات — Service cards"
+          widget: list
+          summary: "{{title_ar}}"
+          fields:
+            - name: tag_ar
+              label: "الشارة — Tag (عربي)"
+              widget: string
+            - name: tag_en
+              label: "الشارة — Tag (English)"
+              widget: string
+            - name: tag_style
+              label: "لون الشارة — Tag color"
+              widget: select
+              options:
+                - { value: "tag-aqua", label: "أزرق فاتح — Aqua" }
+                - { value: "tag-celery", label: "أخضر فاتح — Celery" }
+            - name: title_ar
+              label: "العنوان — Title (عربي)"
+              widget: string
+            - name: title_en
+              label: "العنوان — Title (English)"
+              widget: string
+            - name: points
+              label: "النقاط — Points"
+              widget: list
+              summary: "{{text_ar}}"
+              fields:
+                - name: text_ar
+                  label: "النقطة — Point (عربي)"
+                  widget: string
+                - name: text_en
+                  label: "النقطة — Point (English)"
+                  widget: string
+  - name: skills
+    label: "المهارات (Skills)"
+    icon: psychology
+    file: content/skills.json
+    fields:
+        - name: items
+          label: "المهارات — Skills"
+          widget: list
+          summary: "{{name_ar}}"
+          fields:
+            - name: name_ar
+              label: "المهارة — Skill (عربي)"
+              widget: string
+            - name: name_en
+              label: "المهارة — Skill (English)"
+              widget: string
+  - name: works
+    label: "الأعمال المختارة (Selected Work)"
+    icon: collections
+    file: content/works.json
+    fields:
+        - name: eyebrow_ar
+          label: "نص صغير فوق العنوان — Eyebrow (عربي)"
+          widget: string
+        - name: eyebrow_en
+          label: "نص صغير فوق العنوان — Eyebrow (English)"
+          widget: string
+        - name: heading_ar
+          label: "العنوان — Heading (عربي)"
+          widget: string
+        - name: heading_en
+          label: "العنوان — Heading (English)"
+          widget: string
+        - name: items
+          label: "بطاقات الأعمال — Work cards"
+          widget: list
+          summary: "{{title_ar}}"
+          fields:
+            - name: title_ar
+              label: "العنوان — Title (عربي)"
+              widget: string
+            - name: title_en
+              label: "العنوان — Title (English)"
+              widget: string
+            - name: text_ar
+              label: "الوصف — Description (عربي)"
+              widget: text
+            - name: text_en
+              label: "الوصف — Description (English)"
+              widget: text
+            - name: image
+              label: "صورة (اختياري) — Image (optional)"
+              widget: image
+              required: false
+              hint: "اتركها فارغة لإخفاء الصورة. Leave empty to hide."
+            - name: video
+              label: "رابط فيديو (اختياري) — Video URL (optional)"
+              widget: string
+              required: false
+              hint: "رابط YouTube أو Vimeo أو ملف mp4. اتركه فارغًا للإخفاء. YouTube/Vimeo/mp4 link; leave empty to hide."
+  - name: experience
+    label: "الخبرة (Experience)"
+    icon: timeline
+    file: content/experience.json
+    fields:
+        - name: eyebrow_ar
+          label: "نص صغير فوق العنوان — Eyebrow (عربي)"
+          widget: string
+        - name: eyebrow_en
+          label: "نص صغير فوق العنوان — Eyebrow (English)"
+          widget: string
+        - name: heading_ar
+          label: "العنوان — Heading (عربي)"
+          widget: string
+        - name: heading_en
+          label: "العنوان — Heading (English)"
+          widget: string
+        - name: items
+          label: "الوظائف — Jobs"
+          widget: list
+          summary: "{{title_ar}}"
+          fields:
+            - name: when
+              label: "الفترة — Period"
+              widget: string
+            - name: title_ar
+              label: "المسمى — Job title (عربي)"
+              widget: string
+            - name: title_en
+              label: "المسمى — Job title (English)"
+              widget: string
+            - name: where_ar
+              label: "الجهة والمكان — Employer & place (عربي)"
+              widget: string
+            - name: where_en
+              label: "الجهة والمكان — Employer & place (English)"
+              widget: string
+            - name: text_ar
+              label: "الوصف — Description (عربي)"
+              widget: text
+            - name: text_en
+              label: "الوصف — Description (English)"
+              widget: text
+  - name: education
+    label: "التعليم والشهادات (Education)"
+    icon: school
+    file: content/education.json
+    fields:
+        - name: eyebrow_ar
+          label: "نص صغير فوق العنوان — Eyebrow (عربي)"
+          widget: string
+        - name: eyebrow_en
+          label: "نص صغير فوق العنوان — Eyebrow (English)"
+          widget: string
+        - name: heading_ar
+          label: "العنوان — Heading (عربي)"
+          widget: string
+        - name: heading_en
+          label: "العنوان — Heading (English)"
+          widget: string
+        - name: items
+          label: "البطاقات — Cards"
+          widget: list
+          summary: "{{title_ar}}"
+          fields:
+            - name: title_ar
+              label: "العنوان — Title (عربي)"
+              widget: string
+            - name: title_en
+              label: "العنوان — Title (English)"
+              widget: string
+            - name: style
+              label: "طريقة عرض السطور — Lines style"
+              widget: select
+              options:
+                - { value: "paragraphs", label: "فقرات — Paragraphs" }
+                - { value: "bullets", label: "نقاط — Bullets" }
+            - name: lines
+              label: "السطور — Lines"
+              widget: list
+              summary: "{{text_ar}}"
+              fields:
+                - name: text_ar
+                  label: "السطر — Line (عربي)"
+                  widget: string
+                - name: text_en
+                  label: "السطر — Line (English)"
+                  widget: string
+  - name: contact
+    label: "التواصل (Contact)"
+    icon: mail
+    file: content/contact.json
+    fields:
+        - name: heading_ar
+          label: "العنوان — Heading (عربي)"
+          widget: string
+        - name: heading_en
+          label: "العنوان — Heading (English)"
+          widget: string
+        - name: intro_ar
+          label: "النص التمهيدي — Intro (عربي)"
+          widget: text
+        - name: intro_en
+          label: "النص التمهيدي — Intro (English)"
+          widget: text
+        - name: rows
+          label: "بيانات التواصل — Contact rows"
+          widget: list
+          summary: "{{label_ar}}"
+          fields:
+            - name: label_ar
+              label: "العنوان الصغير — Label (عربي)"
+              widget: string
+            - name: label_en
+              label: "العنوان الصغير — Label (English)"
+              widget: string
+            - name: value_ar
+              label: "القيمة — Value (عربي)"
+              widget: string
+            - name: value_en
+              label: "القيمة — Value (English)"
+              widget: string
+            - name: link
+              label: "رابط (اختياري) — Link (optional)"
+              widget: string
+              required: false
+              hint: "مثال: tel:+9665... أو mailto:... اتركه فارغًا إن لم يوجد رابط."

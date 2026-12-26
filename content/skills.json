@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "name_ar": "Power BI",
+      "name_en": "Power BI"
+    },
+    {
+      "name_ar": "Excel",
+      "name_en": "Excel"
+    },
+    {
+      "name_ar": "ArcGIS (أساسي)",
+      "name_en": "ArcGIS (basic)"
+    },
+    {
+      "name_ar": "SQL (أساسيات)",
+      "name_en": "SQL (fundamentals)"
+    },
+    {
+      "name_ar": "Python (قيد التعلم)",
+      "name_en": "Python (learning)"
+    },
+    {
+      "name_ar": "Photoshop",
+      "name_en": "Photoshop"
+    },
+    {
+      "name_ar": "Illustrator",
+      "name_en": "Illustrator"
+    },
+    {
+      "name_ar": "InDesign",
+      "name_en": "InDesign"
+    },
+    {
+      "name_ar": "Affinity Designer",
+      "name_en": "Affinity Designer"
+    },
+    {
+      "name_ar": "Windows Server",
+      "name_en": "Windows Server"
+    },
+    {
+      "name_ar": "Linux",
+      "name_en": "Linux"
+    },
+    {
+      "name_ar": "شبكات",
+      "name_en": "Networks"
+    }
+  ]
+}

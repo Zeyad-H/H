@@ -1,0 +1,89 @@
+{
+  "eyebrow_ar": "المسار المهني",
+  "eyebrow_en": "Career path",
+  "heading_ar": "الخبرة",
+  "heading_en": "Experience",
+  "items": [
+    {
+      "when": "Oct 2018 – Jun 2026",
+      "title_ar": "مسؤول تقارير الصحة والتغذية",
+      "title_en": "Health & Nutrition Reporting Officer",
+      "where_ar": "INTERSOS — اليمن",
+      "where_en": "INTERSOS — Yemen",
+      "text_ar": "جمع وإدخال البيانات الميدانية، وإعداد التقرير الشهري المفصل مع قاعدة بيانات المشروع والتقرير السردي، ومتابعة مؤشرات الأداء، وأرشفة وسائل التحقق. أُغلقت المشاريع التي عملت على تقاريرها دون ملاحظات أو أخطاء، وقدمت أيضًا دعمًا تقنيًا للزملاء لغياب أخصائي تقنية معلومات في المكتب.",
+      "text_en": "Collected and entered field data, prepared the detailed monthly report with the project database and the narrative report, tracked KPIs and archived verification material. The projects I reported on closed without remarks or errors, and I also provided IT support to colleagues as the office had no IT specialist."
+    },
+    {
+      "when": "2016 – 2017",
+      "title_ar": "مصمم جرافيك",
+      "title_en": "Graphic Designer",
+      "where_ar": "شركة العبيكان التعليمية — السعودية",
+      "where_en": "Obeikan Education — Saudi Arabia",
+      "text_ar": "المساهمة في تطوير مناهج الرياضيات لدولة قطر.",
+      "text_en": "Contributed to developing mathematics curricula for Qatar."
+    },
+    {
+      "when": "2014 – 2016",
+      "title_ar": "مدير إداري",
+      "title_en": "Administrative Director",
+      "where_ar": "مؤسسة البصر العالمية — بنغلاديش",
+      "where_en": "Albassar International Foundation — Bangladesh",
+      "text_ar": "إدارة عمليات مستشفى مكة للعيون فرع تانغيل والإشراف على التشغيل والإدارة العامة.",
+      "text_en": "Managed operations of Makka Eye Hospital's Tangail branch, overseeing operations and general administration."
+    },
+    {
+      "when": "2008 – 2012",
+      "title_ar": "أخصائي تقنية معلومات",
+      "title_en": "IT Specialist",
+      "where_ar": "مدارس الرياض — السعودية",
+      "where_en": "Riyadh Schools — Saudi Arabia",
+      "text_ar": "إدارة الشبكات السلكية واللاسلكية والأنظمة السمعية البصرية ومعامل الحاسوب واللغات وتقنيات الفصول الذكية، ودعم المستخدمين.",
+      "text_en": "Managed wired/wireless networks, AV systems, computer and language labs and smart-classroom technology, with end-user support."
+    },
+    {
+      "when": "2011 – 2012",
+      "title_ar": "مدرب حاسوب (دوام جزئي)",
+      "title_en": "Computer Instructor (part-time)",
+      "where_ar": "جامعة الملك سعود — السعودية",
+      "where_en": "King Saud University — Saudi Arabia",
+      "text_ar": "تدريب طلاب المرحلة الجامعية على تطبيقات مايكروسوفت أوفيس في الفترة المسائية.",
+      "text_en": "Trained undergraduate students in Microsoft Office applications in the evenings."
+    },
+    {
+      "when": "2010 – 2012",
+      "title_ar": "مصمم جرافيك (مسائي)",
+      "title_en": "Graphic Designer (evenings)",
+      "where_ar": "شركة العبيكان التعليمية — السعودية",
+      "where_en": "Obeikan Education — Saudi Arabia",
+      "text_ar": "المساهمة في تطوير مناهج الرياضيات والعلوم الطبيعية للسعودية والبحرين والأردن.",
+      "text_en": "Contributed to mathematics and natural-science curricula for Saudi Arabia, Bahrain and Jordan."
+    },
+    {
+      "when": "2008",
+      "title_ar": "مصمم جرافيك وويب",
+      "title_en": "Graphic / Web Designer",
+      "where_ar": "فضاء القنوات — السعودية",
+      "where_en": "Space Channels — Saudi Arabia",
+      "text_ar": "تصميم وإطلاق ثلاثة مواقع إلكترونية ومواد تسويقية متنوعة.",
+      "text_en": "Designed and launched three websites and varied marketing materials."
+    },
+    {
+      "when": "2005 – 2008",
+      "title_ar": "مدرب حاسوب وقائم بأعمال المدير",
+      "title_en": "Computer Instructor & Acting Manager",
+      "where_ar": "مركز بيرفكت — اليمن",
+      "where_en": "Perfect Center — Yemen",
+      "text_ar": "عضو هيئة تدريس، ثم قائم بأعمال المدير في السنة الأخيرة وقيادة العمليات التشغيلية والإدارية.",
+      "text_en": "Teaching staff member, then Acting Manager in the final year, leading operational and administrative work."
+    },
+    {
+      "when": "2007",
+      "title_ar": "مشرف إداري",
+      "title_en": "Supervisor",
+      "where_ar": "YCI — اليمن",
+      "where_en": "YCI — Yemen",
+      "text_ar": "إدارة فريق عمل من 500 موظف في فرع بلحاف، والإشراف على العقود والرواتب والإجازات والموارد البشرية.",
+      "text_en": "Managed a 500-employee workforce at the Balhaf branch, overseeing contracts, payroll, leave and HR operations."
+    }
+  ]
+}

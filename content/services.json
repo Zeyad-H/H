@@ -1,0 +1,85 @@
+{
+  "eyebrow_ar": "ماذا أقدم",
+  "eyebrow_en": "What I do",
+  "heading_ar": "الخدمات",
+  "heading_en": "Services",
+  "lead_ar": "ثلاثة مسارات تجتمع في نقطة واحدة: معلومة دقيقة تصل إلى صانع القرار بشكل واضح وسريع.",
+  "lead_en": "Three tracks meeting at one point: accurate information reaching decision-makers clearly and quickly.",
+  "items": [
+    {
+      "tag_ar": "المسار الرئيسي",
+      "tag_en": "Main track",
+      "tag_style": "tag-aqua",
+      "title_ar": "تحليل البيانات والتقارير",
+      "title_en": "Data Analysis & Reporting",
+      "points": [
+        {
+          "text_ar": "لوحات متابعة Power BI وتقارير Excel متقدمة",
+          "text_en": "Power BI dashboards and advanced Excel reporting"
+        },
+        {
+          "text_ar": "تقارير شهرية ونصف سنوية وسنوية مع قواعد بيانات المشاريع",
+          "text_en": "Monthly, semi-annual and annual reports with project databases"
+        },
+        {
+          "text_ar": "متابعة مؤشرات الأداء KPI مقابل الأهداف، وساهمت في بناء نظام تنبيه مبكر للانحرافات",
+          "text_en": "KPI tracking against targets; contributed to building an early-alert system for variances"
+        },
+        {
+          "text_ar": "التحقق من البيانات وأرشفة وسائل التحقق الميدانية",
+          "text_en": "Data validation and archiving of field verification material"
+        }
+      ]
+    },
+    {
+      "tag_ar": "مسار داعم",
+      "tag_en": "Supporting track",
+      "tag_style": "tag-celery",
+      "title_ar": "التصميم الجرافيكي",
+      "title_en": "Graphic Design",
+      "points": [
+        {
+          "text_ar": "هويات بصرية وقوالب تقارير وإنفوجرافيك",
+          "text_en": "Visual identities, report templates and infographics"
+        },
+        {
+          "text_ar": "تصميم مناهج تعليمية (رياضيات وعلوم) لعدة دول",
+          "text_en": "Educational curricula design (mathematics & science) for several countries"
+        },
+        {
+          "text_ar": "خرائط وبروشورات وأغلفة كتب ومواد تسويقية",
+          "text_en": "Maps, brochures, book covers and marketing materials"
+        },
+        {
+          "text_ar": "Adobe Photoshop وIllustrator وInDesign وAffinity Designer",
+          "text_en": "Adobe Photoshop, Illustrator, InDesign and Affinity Designer"
+        }
+      ]
+    },
+    {
+      "tag_ar": "مسار داعم",
+      "tag_en": "Supporting track",
+      "tag_style": "tag-celery",
+      "title_ar": "الدعم التقني",
+      "title_en": "IT Support",
+      "points": [
+        {
+          "text_ar": "إدارة البنية التحتية للشبكات السلكية واللاسلكية",
+          "text_en": "Wired and wireless network infrastructure"
+        },
+        {
+          "text_ar": "معامل الحاسوب والفصول الذكية والأنظمة السمعية البصرية",
+          "text_en": "Computer labs, smart classrooms and AV systems"
+        },
+        {
+          "text_ar": "دعم المستخدمين وحل مشكلاتهم اليومية",
+          "text_en": "End-user support and day-to-day troubleshooting"
+        },
+        {
+          "text_ar": "Windows Server وLinux وmacOS",
+          "text_en": "Windows Server, Linux and macOS"
+        }
+      ]
+    }
+  ]
+}
