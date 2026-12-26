@@ -90,7 +90,7 @@ singletons:
           label: "رابط فيديو (اختياري) — Video URL (optional)"
           widget: string
           required: false
-          hint: "رابط YouTube أو Vimeo أو ملف mp4. اتركه فارغًا للإخفاء. YouTube/Vimeo/mp4 link; leave empty to hide."
+          hint: "رابط YouTube أو Vimeo أو Google Drive أو ملف mp4. اتركه فارغًا للإخفاء. YouTube/Vimeo/Google Drive/mp4 link; leave empty to hide."
   - name: stats
     label: "الأرقام والإحصاءات (Stats)"
     icon: bar_chart
@@ -226,7 +226,7 @@ singletons:
               label: "رابط فيديو (اختياري) — Video URL (optional)"
               widget: string
               required: false
-              hint: "رابط YouTube أو Vimeo أو ملف mp4. اتركه فارغًا للإخفاء. YouTube/Vimeo/mp4 link; leave empty to hide."
+              hint: "رابط YouTube أو Vimeo أو Google Drive أو ملف mp4. اتركه فارغًا للإخفاء. YouTube/Vimeo/Google Drive/mp4 link; leave empty to hide."
   - name: experience
     label: "الخبرة (Experience)"
     icon: timeline
