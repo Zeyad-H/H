@@ -5,6 +5,14 @@
   "heading_en": "Selected Work",
   "items": [
     {
+      "title_ar": "فيديو من إنتاجي — من صنعاء إلى العمارة",
+      "title_en": "Video Production — From Sana'a to the Building",
+      "text_ar": "فيديو قصير من إنتاجي: انتقال بصري من صنعاء إلى موقع العمارة مع عرض أبعادها ومخططها.",
+      "text_en": "A short video I produced: a visual journey from Sana'a to the building site, showing its dimensions and floor plan.",
+      "image": "",
+      "video": "https://drive.google.com/file/d/1FfZ5J5wN7CfcbwYjxqfsombnbKiagpzc/view?usp=drive_link"
+    },
+    {
       "title_ar": "تقارير ولوحات صحة وتغذية",
       "title_en": "Health & Nutrition Reports and Dashboards",
       "text_ar": "تقارير شهرية مفصلة وسردية ولوحات متابعة لـ12 مشروعًا صحيًا مُموَّلًا من مانحين خلال فترة عملي مع INTERSOS، غالبًا مشروع أو مشروعان في آن واحد.",
@@ -15,9 +23,9 @@
     {
       "title_ar": "خريطة انتشار في بنغلاديش",
       "title_en": "Distribution Map, Bangladesh",
-      "text_ar": "خريطة انتشار لمؤسسة تعمل في مجال طب العيون في بنغلاديش — بيانات جغرافية مرسومة بصريًا بشكل واضح.",
-      "text_en": "A distribution map for an eye-care foundation in Bangladesh — geographic data drawn clearly and visually.",
-      "image": "",
+      "text_ar": "خريطة انتشار لمؤسسة طب عيون في بنغلاديش.",
+      "text_en": "Distribution map for an eye-care foundation in Bangladesh.",
+      "image": "assets/Bangladesh.jpg",
       "video": ""
     },
     {
