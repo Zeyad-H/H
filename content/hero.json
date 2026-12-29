@@ -1,16 +1,19 @@
 {
-  "roles_ar": "محلل بيانات · مصمم جرافيك · أخصائي تقني",
-  "roles_en": "Data Analyst · Graphic Designer · IT Specialist",
+  "roles_ar": "محلل بيانات وتقارير · تصميم · دعم تقني",
+  "roles_en": "Reporting & Data Analyst · Design · IT Support",
   "headline_ar": "أحوّل البيانات الميدانية إلى قرارات واضحة",
   "headline_en": "I turn field data into clear decisions",
-  "sub_ar": "أنا زياد الحميري، مقيم في الرياض. لوحات بيانات وخرائط وتقارير مصممة لتُقرأ بسرعة — ثماني سنوات من تقارير الصحة والتغذية مع INTERSOS، وخلفية في التصميم الجرافيكي وتقنية المعلومات منذ 2005.",
-  "sub_en": "I'm Zeyad Alhemyari, based in Riyadh. Dashboards, maps and reports designed to be read fast — eight years of health & nutrition reporting with INTERSOS, with a background in graphic design and IT since 2005.",
+  "sub_ar": "أنا زياد الحميري، مقيم في الرياض. نحو ثماني سنوات في برامج الصحة والتغذية الإنسانية مع INTERSOS — بيانات وتقارير 12 مشروعًا ممولًا من مانحين، ولوحات متابعة وخرائط مصممة لتُقرأ بسرعة — وخلفية في التصميم الجرافيكي وتقنية المعلومات منذ 2005.",
+  "sub_en": "I'm Zeyad Alhemyari, based in Riyadh. Almost eight years in humanitarian health & nutrition programs with INTERSOS — data and reporting for 12 donor-funded projects, with dashboards and maps designed to be read fast — plus a background in graphic design and IT since 2005.",
   "cta_ar": "تواصل معي",
   "cta_en": "Contact me",
   "work_link_ar": "شاهد الأعمال",
   "work_link_en": "See my work",
-  "cv_link_ar": "حمّل السيرة الذاتية",
-  "cv_link_en": "Download CV",
+  "cv_link_ar": "السيرة PDF — عربي",
+  "cv_link_en": "CV PDF — Arabic",
   "image": "",
-  "video": ""
+  "video": "",
+  "cv_file": "assets/Zeyad_Alhemyari_CV.docx",
+  "cv_file_ar": "assets/Zeyad_Alhemyari_CV%20_AR.pdf",
+  "cv_file_en": "assets/Zeyad_Alhemyari_CV_EN.pdf"
 }

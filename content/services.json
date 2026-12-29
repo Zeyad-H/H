@@ -14,20 +14,20 @@
       "title_en": "Data Analysis & Reporting",
       "points": [
         {
-          "text_ar": "لوحات متابعة Power BI وتقارير Excel متقدمة",
-          "text_en": "Power BI dashboards and advanced Excel reporting"
+          "text_ar": "لوحات متابعة Excel وPower BI بمؤشرات إنجاز مقابل المستهدفات",
+          "text_en": "Excel and Power BI dashboards tracking achievement against targets"
         },
         {
-          "text_ar": "تقارير شهرية ونصف سنوية وسنوية مع قواعد بيانات المشاريع",
-          "text_en": "Monthly, semi-annual and annual reports with project databases"
+          "text_ar": "تقارير شهرية ونصف سنوية وسنوية وتقارير نهاية مشاريع للمانحين والكلستر",
+          "text_en": "Monthly, semi-annual, annual and end-of-project reports for donors and clusters"
         },
         {
-          "text_ar": "متابعة مؤشرات الأداء KPI مقابل الأهداف، وساهمت في بناء نظام تنبيه مبكر للانحرافات",
-          "text_en": "KPI tracking against targets; contributed to building an early-alert system for variances"
+          "text_ar": "تنظيف البيانات والتحقق منها وإدارة قواعد بيانات المشاريع وقوالبها",
+          "text_en": "Data cleaning and validation, project databases and reporting templates"
         },
         {
-          "text_ar": "التحقق من البيانات وأرشفة وسائل التحقق الميدانية",
-          "text_en": "Data validation and archiving of field verification material"
+          "text_ar": "متابعة مؤشرات الأداء KPI، وساهمت في بناء نظام تنبيه مبكر للانحرافات",
+          "text_en": "KPI tracking; contributed to building an early-alert system for variances"
         }
       ]
     },
@@ -39,20 +39,20 @@
       "title_en": "Graphic Design",
       "points": [
         {
-          "text_ar": "هويات بصرية وقوالب تقارير وإنفوجرافيك",
-          "text_en": "Visual identities, report templates and infographics"
+          "text_ar": "إنفوجرافيك وفيديوهات موشن وعروض تقديمية تنفيذية",
+          "text_en": "Infographics, motion videos and executive presentations"
+        },
+        {
+          "text_ar": "هويات بصرية وقوالب تقارير وخرائط وبروشورات وأغلفة كتب",
+          "text_en": "Visual identities, report templates, maps, brochures and book covers"
         },
         {
           "text_ar": "تصميم مناهج تعليمية (رياضيات وعلوم) لعدة دول",
           "text_en": "Educational curricula design (mathematics & science) for several countries"
         },
         {
-          "text_ar": "خرائط وبروشورات وأغلفة كتب ومواد تسويقية",
-          "text_en": "Maps, brochures, book covers and marketing materials"
-        },
-        {
-          "text_ar": "Adobe Photoshop وIllustrator وInDesign وAffinity Designer",
-          "text_en": "Adobe Photoshop, Illustrator, InDesign and Affinity Designer"
+          "text_ar": "Photoshop وIllustrator وInDesign وAffinity Designer والمونتاج",
+          "text_en": "Photoshop, Illustrator, InDesign, Affinity Designer and video editing"
         }
       ]
     },

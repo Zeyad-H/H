@@ -81,6 +81,19 @@ singletons:
         - name: cv_link_en
           label: "زر السيرة — CV button (English)"
           widget: string
+        - name: cv_file
+          label: "ملف السيرة للتحميل — CV file"
+          widget: file
+          required: false
+          hint: "ملف Word أو PDF يُحمَّل من زر السيرة. Word/PDF file downloaded from the CV button."
+        - name: cv_file_ar
+          label: "السيرة PDF عربي — CV PDF (Arabic)"
+          widget: file
+          required: false
+        - name: cv_file_en
+          label: "السيرة PDF إنجليزي — CV PDF (English)"
+          widget: file
+          required: false
         - name: image
           label: "صورة (اختياري) — Image (optional)"
           widget: image
@@ -227,6 +240,22 @@ singletons:
               widget: string
               required: false
               hint: "رابط YouTube أو Vimeo أو Google Drive أو ملف mp4. اتركه فارغًا للإخفاء. YouTube/Vimeo/Google Drive/mp4 link; leave empty to hide."
+            - name: image2
+              label: "صورة ثانية (اختياري) — Second image (optional)"
+              widget: image
+              required: false
+            - name: link
+              label: "رابط فتح (PDF/صورة كاملة) — Open link (PDF/full image)"
+              widget: string
+              required: false
+            - name: link_label_ar
+              label: "نص الرابط — Link label (عربي)"
+              widget: string
+              required: false
+            - name: link_label_en
+              label: "نص الرابط — Link label (English)"
+              widget: string
+              required: false
   - name: experience
     label: "الخبرة (Experience)"
     icon: timeline
