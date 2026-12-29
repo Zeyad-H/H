@@ -69,23 +69,18 @@ singletons:
         - name: cta_en
           label: "زر التواصل — Contact button (English)"
           widget: string
-        - name: work_link_ar
-          label: "رابط الأعمال — Work link (عربي)"
-          widget: string
-        - name: work_link_en
-          label: "رابط الأعمال — Work link (English)"
-          widget: string
         - name: cv_link_ar
-          label: "زر السيرة — CV button (عربي)"
+          label: "زر السيرة العربية — Arabic CV button (عربي)"
           widget: string
         - name: cv_link_en
-          label: "زر السيرة — CV button (English)"
+          label: "زر السيرة العربية — Arabic CV button (English)"
           widget: string
-        - name: cv_file
-          label: "ملف السيرة للتحميل — CV file"
-          widget: file
-          required: false
-          hint: "ملف Word أو PDF يُحمَّل من زر السيرة. Word/PDF file downloaded from the CV button."
+        - name: cv2_link_ar
+          label: "زر السيرة الإنجليزية — English CV button (عربي)"
+          widget: string
+        - name: cv2_link_en
+          label: "زر السيرة الإنجليزية — English CV button (English)"
+          widget: string
         - name: cv_file_ar
           label: "السيرة PDF عربي — CV PDF (Arabic)"
           widget: file

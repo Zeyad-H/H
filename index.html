@@ -144,10 +144,8 @@ footer img{height:34px;margin:0 auto 10px}
       <p class="sub" data-ar="أنا زياد الحميري، مقيم في الرياض. لوحات بيانات وخرائط وتقارير مصممة لتُقرأ بسرعة — سبع سنوات من تقارير الصحة والتغذية مع INTERSOS، وخلفية في التصميم الجرافيكي وتقنية المعلومات منذ 2005." data-en="I'm Zeyad Alhemyari, based in Riyadh. Dashboards, maps and reports designed to be read fast — seven years of health &amp; nutrition reporting with INTERSOS, with a background in graphic design and IT since 2005.">أنا زياد الحميري، مقيم في الرياض. لوحات بيانات وخرائط وتقارير مصممة لتُقرأ بسرعة — سبع سنوات من تقارير الصحة والتغذية مع INTERSOS، وخلفية في التصميم الجرافيكي وتقنية المعلومات منذ 2005.</p>
       <div class="btns">
         <a class="btn btn-cta" href="mailto:z.hemyari@gmail.com" data-ar="تواصل معي" data-en="Contact me">تواصل معي</a>
-        <a class="btn btn-link" href="#work" data-ar="شاهد الأعمال" data-en="See my work">شاهد الأعمال</a>
-        <a class="btn" href="assets/Zeyad_Alhemyari_CV%20_AR.pdf" download data-ar="السيرة PDF — عربي" data-en="CV PDF — Arabic">السيرة PDF — عربي</a>
-        <a class="btn" href="assets/Zeyad_Alhemyari_CV_EN.pdf" download data-ar="السيرة PDF — English" data-en="CV PDF — English">السيرة PDF — English</a>
-        <a class="btn btn-link" href="assets/Zeyad_Alhemyari_CV.docx" download data-ar="Word" data-en="Word">Word</a>
+        <a class="btn" href="assets/Zeyad_Alhemyari_CV%20_AR.pdf" download data-ar="السيرة العربية" data-en="Arabic CV">السيرة العربية</a>
+        <a class="btn" href="assets/Zeyad_Alhemyari_CV_EN.pdf" download data-ar="السيرة الإنجليزية" data-en="English CV">السيرة الإنجليزية</a>
       </div>
       <div class="hero-media" id="heroMedia" hidden></div>
     </div>
@@ -415,10 +413,8 @@ footer img{height:34px;margin:0 auto 10px}
       setText('.hero p.sub',t(hero,'sub'));
       var btns=document.querySelectorAll('.hero .btns a');
       if(btns[0]) btns[0].textContent=t(hero,'cta');
-      if(btns[1]) btns[1].textContent=t(hero,'work_link');
-      if(btns[2]){ btns[2].textContent=t(hero,'cv_link'); if(hero.cv_file_ar) btns[2].href=mediaUrl(hero.cv_file_ar); }
-      if(btns[3]&&hero.cv_file_en) btns[3].href=mediaUrl(hero.cv_file_en);
-      if(btns[4]&&hero.cv_file) btns[4].href=mediaUrl(hero.cv_file);
+      if(btns[1]){ btns[1].textContent=t(hero,'cv_link'); if(hero.cv_file_ar) btns[1].href=mediaUrl(hero.cv_file_ar); }
+      if(btns[2]){ btns[2].textContent=t(hero,'cv2_link'); if(hero.cv_file_en) btns[2].href=mediaUrl(hero.cv_file_en); }
       var tiles=document.getElementById('heroTiles');
       var old=document.getElementById('heroImg'); if(old) old.remove();
       if(hero.image){ if(tiles) tiles.style.display='none';
