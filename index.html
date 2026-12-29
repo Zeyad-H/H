@@ -101,7 +101,8 @@ footer img{height:34px;margin:0 auto 10px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 .media-img{width:100%;height:auto;max-height:220px;object-fit:cover;object-position:top;border-radius:12px;margin-bottom:16px}
-.media-img2{width:100%;height:auto;max-height:130px;object-fit:cover;object-position:top;border-radius:12px;margin:14px 0 4px;border:1px solid var(--line)}
+.media-img2{width:100%;height:auto;max-height:190px;object-fit:cover;object-position:top;border-radius:12px;margin:14px 0 4px;border:1px solid var(--line)}
+.card a.img-link{display:block}
 .work-link{display:inline-block;margin-top:12px;font-weight:700}
 .media-video{position:relative;aspect-ratio:16/9;margin-bottom:16px}
 .media-video iframe,.media-video video{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}
@@ -237,7 +238,7 @@ footer img{height:34px;margin:0 auto 10px}
     <p class="eyebrow" data-ar="نماذج من العمل" data-en="Selected work">نماذج من العمل</p>
     <h2 data-ar="أعمال مختارة" data-en="Selected Work">أعمال مختارة</h2>
     <div class="grid3" id="worksGrid">
-      <article class="card"><img class="media-img" src="assets/image-07.jpg" alt="" loading="lazy"><h3>داشبورد صحة وتغذية — Excel وPower BI</h3><p>لوحة متابعة لبرامج الصحة والتغذية في INTERSOS ضمن تقارير 12 مشروعًا ممولًا من مانحين. الأسماء والأرقام الحساسة مموّهة.</p><a class="work-link" href="assets/image-07.jpg" target="_blank" rel="noopener">افتح الصورة كاملة ↗</a></article>
+      <article class="card"><a class="img-link" href="assets/image-07.jpg" target="_blank" rel="noopener"><img class="media-img" src="assets/image-07.jpg" alt="" loading="lazy"></a><h3>داشبورد صحة وتغذية — Excel وPower BI</h3><p>لوحة متابعة لبرامج الصحة والتغذية في INTERSOS ضمن تقارير 12 مشروعًا ممولًا من مانحين. الأسماء والأرقام الحساسة مموّهة.</p><a class="img-link" href="assets/image-06.jpg" target="_blank" rel="noopener"><img class="media-img2" src="assets/image-06.jpg" alt="" loading="lazy"></a><a class="work-link" href="assets/image-07.jpg" target="_blank" rel="noopener">افتح الصورة كاملة ↗</a></article>
       <article class="card"><div class="media-video"><iframe src="https://drive.google.com/file/d/1g8_SwbJWJ8lKqfpI9OO8PogcKyHs1nZT/preview" allowfullscreen loading="lazy" title="video"></iframe></div><h3>فيديو إنفوجرافيك — الرواد الشباب</h3><p>فيديو إنفوجرافيك من تصميمي وإنتاجي لمشروع «الرواد الشباب: من الطاقة إلى المسؤولية».</p></article>
       <article class="card"><h3>عرض تقديمي تنفيذي — الرواد الشباب</h3><p>العرض التنفيذي لنفس المشروع (27 صفحة) بهوية بصرية موحدة.</p><a class="work-link" href="assets/presentation-03.pdf" target="_blank" rel="noopener">افتح العرض PDF ↗</a></article>
       <article class="card"><img class="media-img" src="assets/Bangladesh.jpg" alt="" loading="lazy"><h3>خريطة أنشطة مؤسسة البصر — بنغلاديش</h3><p>خريطة توزيع مستشفيات ومخيمات مؤسسة البصر لطب العيون في بنغلاديش.</p><a class="work-link" href="assets/Bangladesh.jpg" target="_blank" rel="noopener">افتح الخريطة كاملة ↗</a></article>
@@ -398,7 +399,7 @@ footer img{height:34px;margin:0 auto 10px}
       return '<div class="media-video"><video controls preload="metadata" src="'+esc(mediaUrl(u))+'"></video></div>';
     return '';
   }
-  function imgHtml(u,cls){ return u?'<img class="'+(cls||'media-img')+'" src="'+esc(mediaUrl(u))+'" alt="" loading="lazy">':''; }
+  function imgHtml(u,cls){ return u?'<a class="img-link" href="'+esc(mediaUrl(u))+'" target="_blank" rel="noopener"><img class="'+(cls||'media-img')+'" src="'+esc(mediaUrl(u))+'" alt="" loading="lazy"></a>':''; }
   function setText(sel,val){var el=document.querySelector(sel); if(el&&val) el.textContent=val;}
   function render(){
     if(!content) return;
